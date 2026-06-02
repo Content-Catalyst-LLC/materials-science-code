@@ -1,0 +1,21 @@
+material,strain,stress_mpa
+Structural Steel,0.0000,0
+Structural Steel,0.0005,100
+Structural Steel,0.0010,200
+Structural Steel,0.0015,300
+Structural Steel,0.0020,350
+Structural Steel,0.0040,365
+Structural Steel,0.0060,380
+Recycled Aluminum Alloy,0.0000,0
+Recycled Aluminum Alloy,0.0005,34.5
+Recycled Aluminum Alloy,0.0010,69
+Recycled Aluminum Alloy,0.0015,103.5
+Recycled Aluminum Alloy,0.0020,138
+Recycled Aluminum Alloy,0.0035,220
+Recycled Aluminum Alloy,0.0050,240
+Bamboo Composite Panel,0.0000,0
+Bamboo Composite Panel,0.0010,15
+Bamboo Composite Panel,0.0020,30
+Bamboo Composite Panel,0.0030,45
+Bamboo Composite Panel,0.0040,60
+Bamboo Composite Panel,0.0050,75

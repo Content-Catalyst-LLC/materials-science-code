@@ -1,0 +1,20 @@
+{
+  "lightweight_structural": {
+    "strength_to_weight": 0.40,
+    "stiffness_to_weight": 0.20,
+    "low_embodied_carbon": 0.25,
+    "recyclability": 0.15
+  },
+  "thermal_management": {
+    "thermal_conductivity": 0.45,
+    "low_density": 0.15,
+    "low_embodied_carbon": 0.25,
+    "recyclability": 0.15
+  },
+  "sustainable_infrastructure": {
+    "durability_proxy": 0.30,
+    "low_embodied_carbon": 0.35,
+    "recyclability": 0.20,
+    "availability_proxy": 0.15
+  }
+}

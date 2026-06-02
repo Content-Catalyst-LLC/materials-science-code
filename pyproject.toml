@@ -1,0 +1,10 @@
+[project]
+name = "materials-science-code"
+version = "0.1.0"
+description = "Reproducible materials science teaching and modeling workflows."
+requires-python = ">=3.10"
+authors = [{name = "Content Catalyst LLC"}]
+license = {text = "MIT"}
+
+[tool.ruff]
+line-length = 100

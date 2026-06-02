@@ -1,0 +1,7 @@
+material,environment,chloride_level,temperature_c,relative_humidity_percent,exposure_days,mass_loss_g_m2
+Structural Steel,marine,high,28,85,30,45
+Structural Steel,urban,medium,22,70,30,18
+Structural Steel,dry_indoor,low,20,35,30,3
+Recycled Aluminum Alloy,marine,high,28,85,30,8
+Recycled Aluminum Alloy,urban,medium,22,70,30,4
+Titanium Alloy Ti-6Al-4V,marine,high,28,85,30,1

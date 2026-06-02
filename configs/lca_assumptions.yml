@@ -1,0 +1,6 @@
+functional_unit: "100 kg of material delivered for a representative application"
+system_boundary: "cradle-to-gate with simplified end-of-life recovery credit"
+notes:
+  - "Synthetic teaching data"
+  - "Do not use for certified procurement decisions"
+  - "Replace with verified EPD or LCA data for applied work"

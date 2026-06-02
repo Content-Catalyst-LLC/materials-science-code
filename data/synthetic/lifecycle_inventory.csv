@@ -1,0 +1,6 @@
+material,kg_material,embodied_carbon_kg_co2e_per_kg,recycled_content_fraction,service_life_years,end_of_life_recovery_fraction
+Recycled Aluminum Alloy,100,3.5,0.75,30,0.90
+Structural Steel,100,1.9,0.60,50,0.95
+Carbon Fiber Composite,100,25.0,0.05,25,0.20
+Low-Carbon Concrete,100,0.22,0.10,75,0.30
+Recycled PET,100,2.1,0.65,8,0.65

@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Julia
+.julia/
+Manifest.toml
+
+# Build outputs
+*.o
+*.out
+*.exe
+*.mod
+target/
+build/
+dist/
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
+
+# Generated outputs
+outputs/tmp/
+data/processed/*.tmp
